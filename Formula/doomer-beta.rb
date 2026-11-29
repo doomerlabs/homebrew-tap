@@ -1,30 +1,30 @@
 class DoomerBeta < Formula
   desc "Connect to the Doomer SaaS"
   homepage "https://github.com/doomerlabs/doomer"
-  version "2026.11.28.1-beta.1"
+  version "2026.11.29.1-beta.1"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.28.1-beta.1/doomer_2026.11.28.1-beta.1_darwin_amd64.tar.gz"
-      sha256 "7fc1ee30194d5c916de305afaba14235fae046fb5458af7ca78b46539b06c6d9"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.29.1-beta.1/doomer_2026.11.29.1-beta.1_darwin_amd64.tar.gz"
+      sha256 "66354bd9fbd594ae5ad1576980f2294f5bfcb3ce92fa135dbfea1e85cef94662"
     end
 
     on_arm do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.28.1-beta.1/doomer_2026.11.28.1-beta.1_darwin_arm64.tar.gz"
-      sha256 "b16781e86d22ca23ed0022793d6fc1cdebc78a0e72404103455a5e1d9e586ac6"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.29.1-beta.1/doomer_2026.11.29.1-beta.1_darwin_arm64.tar.gz"
+      sha256 "0135695a78dd2706025459325b0913dc014e9d0f505ef31ca1ce30f18dcb3d89"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.28.1-beta.1/doomer_2026.11.28.1-beta.1_linux_amd64.tar.gz"
-      sha256 "2a7a1abbf0b2728e95151cdb43917450f9c5d09da3191cd9fecf2f9d1f7ee8f2"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.29.1-beta.1/doomer_2026.11.29.1-beta.1_linux_amd64.tar.gz"
+      sha256 "be41f100d1a19353ac164462df9a05c3786d3520723668fa180eab206bb46427"
     end
 
     on_arm do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.28.1-beta.1/doomer_2026.11.28.1-beta.1_linux_arm64.tar.gz"
-      sha256 "42f2dbf745a66f24087fcaf0736bd1c4d429fe946f0c93c6df743b25a7b3dfa4"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.29.1-beta.1/doomer_2026.11.29.1-beta.1_linux_arm64.tar.gz"
+      sha256 "fd949f30ed20d03d626aeb972da0d45809aad895763d40ae5522836f3f434081"
     end
   end
 
