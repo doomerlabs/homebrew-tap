@@ -1,30 +1,30 @@
 class DoomerBeta < Formula
   desc "Connect to the Doomer SaaS"
   homepage "https://github.com/doomerlabs/doomer"
-  version "2026.11.30.1-beta.1"
+  version "2026.12.2.1-beta.1"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.30.1-beta.1/doomer_2026.11.30.1-beta.1_darwin_amd64.tar.gz"
-      sha256 "57d6ce89aca6850a90ba0688b4ce6a184b0b80c8e2ff1f759418a40f20a38f39"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.2.1-beta.1/doomer_2026.12.2.1-beta.1_darwin_amd64.tar.gz"
+      sha256 "13561570cd80052ce4a1391b6473aac8adeb0abda82cee7388531b36a730866c"
     end
 
     on_arm do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.30.1-beta.1/doomer_2026.11.30.1-beta.1_darwin_arm64.tar.gz"
-      sha256 "79616e8718b601019a8ce05a1319cf60621979d1cae4c085291b38a388a5974b"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.2.1-beta.1/doomer_2026.12.2.1-beta.1_darwin_arm64.tar.gz"
+      sha256 "b8d5f1a8f8932ce1506f9230f0fbc06b1cc023c379848332210f93a520b58791"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.30.1-beta.1/doomer_2026.11.30.1-beta.1_linux_amd64.tar.gz"
-      sha256 "c0462c219bdf9849d7254817dc586a4ab8e6c381badef19c3f446add5281b970"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.2.1-beta.1/doomer_2026.12.2.1-beta.1_linux_amd64.tar.gz"
+      sha256 "09d89dcd92409a5c30a6962cc53d261e8fef917e4cedabf2cc98d786ddb02ef9"
     end
 
     on_arm do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.30.1-beta.1/doomer_2026.11.30.1-beta.1_linux_arm64.tar.gz"
-      sha256 "b8535f8f45c85107961166876b85ce076b3a32cc43c3fb5de63af756e121d77b"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.2.1-beta.1/doomer_2026.12.2.1-beta.1_linux_arm64.tar.gz"
+      sha256 "785bbc63f94c1466e660a298c00559f661d005eb1b14e70304d712ff4916f9ce"
     end
   end
 
