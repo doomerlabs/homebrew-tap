@@ -1,30 +1,30 @@
 class DoomerBeta < Formula
   desc "Connect to the Doomer SaaS"
   homepage "https://github.com/doomerlabs/doomer"
-  version "2026.12.15.1-beta.4"
+  version "2026.12.16.1-beta.1"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.15.1-beta.4/doomer_2026.12.15.1-beta.4_darwin_amd64.tar.gz"
-      sha256 "807192b5effa4a3407e4897eddfee37f6759a764efdec0fda9434f61826c3add"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.16.1-beta.1/doomer_2026.12.16.1-beta.1_darwin_amd64.tar.gz"
+      sha256 "da0d907ba0a352c8b588ca35968372c91272206c3d4000d8908a8e51f7dab33d"
     end
 
     on_arm do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.15.1-beta.4/doomer_2026.12.15.1-beta.4_darwin_arm64.tar.gz"
-      sha256 "6852531ff8bcd43a29fb28933737feeb7aa3e3a0639bf89e0b3016aae81f1f62"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.16.1-beta.1/doomer_2026.12.16.1-beta.1_darwin_arm64.tar.gz"
+      sha256 "4a29cb0a20839a3003c5ae1f5c51446571277161f62e98b679d3ebb12ce3fb93"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.15.1-beta.4/doomer_2026.12.15.1-beta.4_linux_amd64.tar.gz"
-      sha256 "c7943b5eb73bc3d56eee8c58dd599025ed0b1b622bf89c16e9dc4a51a2b25ab2"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.16.1-beta.1/doomer_2026.12.16.1-beta.1_linux_amd64.tar.gz"
+      sha256 "5c48d54d5ad9501be386541498d563d3a3b244babe16e37ac52e748ae6f441ed"
     end
 
     on_arm do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.15.1-beta.4/doomer_2026.12.15.1-beta.4_linux_arm64.tar.gz"
-      sha256 "60a00cb9471ce58dce0ffeeb23f8ea933631dc69ef028d5cba860d045d4efd79"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.16.1-beta.1/doomer_2026.12.16.1-beta.1_linux_arm64.tar.gz"
+      sha256 "f64c38360fcc341ae09612d6074c3322153c469ceacd5568b902c300863eb200"
     end
   end
 
