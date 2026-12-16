@@ -1,30 +1,30 @@
 class Doomer < Formula
   desc "Connect to the Doomer SaaS"
   homepage "https://github.com/doomerlabs/doomer"
-  version "2026.11.10.3"
+  version "2026.12.16.1"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.10.3/doomer_2026.11.10.3_darwin_amd64.tar.gz"
-      sha256 "e5239e27602c7e10926ae27c7c318db0b38180fda1f26f58b1c13b959b0ada39"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.16.1/doomer_2026.12.16.1_darwin_amd64.tar.gz"
+      sha256 "3187dd66d83fcfd66b68189ffab3860311a39e7235aeb95cb9e4a1fccd1f55ea"
     end
 
     on_arm do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.10.3/doomer_2026.11.10.3_darwin_arm64.tar.gz"
-      sha256 "d6aed9d2e31e4be8c4253741f78e0f2fe0a5d20edf3c5950ebe6f1db28385032"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.16.1/doomer_2026.12.16.1_darwin_arm64.tar.gz"
+      sha256 "9a8d69d49d61346662f986ab18e1a481502976c52f5281071f3deb016442dfa2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.10.3/doomer_2026.11.10.3_linux_amd64.tar.gz"
-      sha256 "fb76572c65ce5ea342f473ab5fbb54275b60d55c7d9f0df2b3da1bee9fa49875"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.16.1/doomer_2026.12.16.1_linux_amd64.tar.gz"
+      sha256 "aad5de7d3c8289f35d624bb9057bb4990b1114fc75d1e62f598390024d410ca8"
     end
 
     on_arm do
-      url "https://github.com/doomerlabs/doomer/releases/download/2026.11.10.3/doomer_2026.11.10.3_linux_arm64.tar.gz"
-      sha256 "380baf062787607f840f4e32e6c3339b6739684bb162be464f9f7a71fbb8c66e"
+      url "https://github.com/doomerlabs/doomer/releases/download/2026.12.16.1/doomer_2026.12.16.1_linux_arm64.tar.gz"
+      sha256 "c83789e0f2a9680d3b711281913954d4e51fe683f1b9e32eacd14ad16d39b20f"
     end
   end
 
